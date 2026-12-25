@@ -1,0 +1,39 @@
+## Academic Reference
+
+This project implements the Data Encryption Standard (DES) algorithm.
+The design methodology, permutation tables, round structure, and the
+diagrams illustrating the DES structure, Feistel round, key schedule,
+and F-function are adapted from:
+
+> Paar, C., & Pelzl, J. (2010). *Understanding Cryptography: A Textbook
+> for Students and Practitioners*. Springer-Verlag Berlin Heidelberg.
+> ISBN: 978-3-642-04100-6
+
+These diagrams are reproduced for educational purposes, with full
+credit to the original authors, and are not claimed as original work.
+The overall poster layout combining these diagrams was independently
+designed and arranged for this project.
+
+## Scope of Ownership
+
+- The DES algorithm itself is a public cryptographic standard
+  (originally published by NIST, FIPS PUB 46) and is not proprietary
+  to the referenced authors.
+- The diagrams explaining DES internals are adapted from the
+  referenced textbook and are credited to Paar and Pelzl accordingly;
+  they are used here strictly for non-commercial, educational purposes.
+- The poster layout and arrangement of these diagrams into a single
+  presentation banner were created independently for this project.
+- The source code in this repository is an original implementation
+  written independently by the author and is distributed under the
+  license specified in the `LICENSE` file.
+
+## Academic Context
+
+This project was developed as part of coursework at the Faculty of
+Computers and Artificial Intelligence, following the instructional
+approach described in the reference above.
+
+> **Note:** The diagrams in this repository are used for educational
+> purposes under fair use principles. For the original figures, please
+> refer to the cited textbook directly.
